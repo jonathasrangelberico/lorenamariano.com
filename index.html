@@ -6,10 +6,24 @@
   <title>Dra. Lorena Mariano · Médica Dentista no Porto</title>
   <meta name="description" content="Dra. Lorena Mariano — Médica Dentista da família no Porto, Rua de Santa Catarina, 375. Atendimento dos 6 meses aos 100 anos. Especialista em Endodontia, Mestre em Estomatologia e Patologia Oral e Doutorada em Medicina Regenerativa pela Universidade do Porto.">
   <meta name="theme-color" content="#4a1520">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Dra. Lorena Mariano">
+  <link rel="canonical" href="https://lorenamariano.com/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lorenamariano.com/">
+  <meta property="og:site_name" content="Dra. Lorena Mariano">
+  <meta property="og:locale" content="pt_PT">
   <meta property="og:title" content="Dra. Lorena Mariano · Dentista além dos dentes">
   <meta property="og:description" content="Cuidar | Pesquisar | Partilhar. Clínica dentária na Rua de Santa Catarina, 375, Porto.">
-  <meta property="og:image" content="assets/lorena-mariano.jpg">
-  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lorenamariano.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Retrato da Dra. Lorena Mariano, médica dentista no Porto">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dra. Lorena Mariano · Dentista além dos dentes">
+  <meta name="twitter:description" content="Médica Dentista da família no Porto, Rua de Santa Catarina, 375. Endodontia, bruxismo, estomatologia e harmonização facial.">
+  <meta name="twitter:image" content="https://lorenamariano.com/assets/og-image.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a1520'/%3E%3Cpath d='M20 18c-6 0-9 5-8 11 1 5 3 8 4 14 1 4 2 7 4 7s3-3 4-8c1-3 2-5 4-5s3 2 4 5c1 5 2 8 4 8s3-3 4-7c1-6 3-9 4-14 1-6-2-11-8-11-4 0-6 2-8 2s-4-2-8-2z' fill='none' stroke='%23d8b47c' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,17 +32,63 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Dentist",
-    "name": "Dra. Lorena Mariano — Médica Dentista",
-    "url": "https://lorenamariano.com",
-    "image": "https://lorenamariano.com/assets/lorena-mariano.jpg",
-    "telephone": "+351221130281",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rua de Santa Catarina, 375",
-      "addressLocality": "Porto",
-      "addressCountry": "PT"
-    }
+    "@graph": [
+      {
+        "@type": "Dentist",
+        "@id": "https://lorenamariano.com/#clinica",
+        "name": "Dra. Lorena Mariano — Médica Dentista",
+        "url": "https://lorenamariano.com/",
+        "image": "https://lorenamariano.com/assets/lorena-mariano.jpg",
+        "description": "Médica Dentista da família no Porto. Atendimento dos 6 meses aos 100 anos, em português e inglês. Endodontia, bruxismo e dor orofacial, estomatologia e patologia oral, harmonização facial, ortodontia, implantes, prótese e estética dentária.",
+        "telephone": "+351221130281",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua de Santa Catarina, 375",
+          "addressLocality": "Porto",
+          "addressCountry": "PT"
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua+de+Santa+Catarina+375%2C+Porto%2C+Portugal",
+        "areaServed": { "@type": "City", "name": "Porto" },
+        "knowsLanguage": ["pt", "en"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+351911838363",
+          "contactType": "reservations",
+          "availableLanguage": ["Portuguese", "English"]
+        },
+        "medicalSpecialty": "Dentistry",
+        "availableService": [
+          { "@type": "MedicalProcedure", "name": "Endodontia (tratamento de canal)" },
+          { "@type": "MedicalTherapy", "name": "Tratamento de bruxismo e dor orofacial" },
+          { "@type": "MedicalProcedure", "name": "Estomatologia e patologia oral" },
+          { "@type": "MedicalProcedure", "name": "Harmonização facial" },
+          { "@type": "MedicalProcedure", "name": "Ortodontia" },
+          { "@type": "MedicalProcedure", "name": "Implantes dentários" },
+          { "@type": "MedicalProcedure", "name": "Prótese dentária" },
+          { "@type": "MedicalProcedure", "name": "Estética dentária e branqueamento" }
+        ],
+        "employee": { "@id": "https://lorenamariano.com/#lorena" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lorenamariano.com/#lorena",
+        "name": "Lorena Mariano",
+        "honorificPrefix": "Dra.",
+        "jobTitle": "Médica Dentista",
+        "image": "https://lorenamariano.com/assets/lorena-mariano.jpg",
+        "url": "https://lorenamariano.com/",
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Faculdade de Medicina Dentária da Universidade do Porto (FMDUP)" },
+        "knowsAbout": ["Endodontia", "Estomatologia", "Patologia Oral", "Medicina Regenerativa", "Bruxismo", "Harmonização Facial"],
+        "knowsLanguage": ["pt", "en"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lorenamariano.com/#website",
+        "url": "https://lorenamariano.com/",
+        "name": "Dra. Lorena Mariano",
+        "inLanguage": "pt-PT"
+      }
+    ]
   }
   </script>
 

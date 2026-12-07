@@ -1,0 +1,6 @@
+# robots.txt — https://lorenamariano.com
+# Todo o conteúdo público pode ser rastreado por buscadores e assistentes de IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://lorenamariano.com/sitemap.xml
