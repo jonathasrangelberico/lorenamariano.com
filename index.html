@@ -545,14 +545,8 @@
       .footer .container { flex-direction: column; text-align: center; padding-bottom: 96px; }
     }
   </style>
-  <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8L2MJ3494Z"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8L2MJ3494Z');
-  </script>
+  <!-- Aviso de cookies + Google Analytics 4 (o GA só carrega depois do aceite) -->
+  <script src="/assets/js/cookie-consent.js" defer data-ga="G-8L2MJ3494Z" data-lang="pt-PT" data-bg="#fffdf9" data-text="#2b1a1d" data-accent="#66202d" data-accent-text="#fffdf9" data-radius="18px"></script>
 </head>
 <body>
 
@@ -836,7 +830,7 @@
 
   <footer class="footer">
     <div class="container">
-      <span>© <span id="year">2026</span> Dra. Lorena Mariano · Médica Dentista · Porto</span>
+      <span>© <span id="year">2026</span> Dra. Lorena Mariano · Médica Dentista · Porto · <a href="#" data-cookie-prefs>Preferências de cookies</a></span>
       <span>Rua de Santa Catarina, 375, Porto · <a href="tel:+351221130281">+351 221 130 281</a> · <a href="tel:+351911838363">+351 911 838 363</a></span>
     </div>
   </footer>

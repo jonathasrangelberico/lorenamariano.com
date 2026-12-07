@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script async src="https://cdn.ampproject.org/v0.js"></script>
-<script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script><script async custom-element="amp-iframe" src="https://cdn.ampproject.org/v0/amp-iframe-0.1.js"></script>
+<script async custom-element="amp-analytics" src="https://cdn.ampproject.org/v0/amp-analytics-0.1.js"></script><script async custom-element="amp-consent" src="https://cdn.ampproject.org/v0/amp-consent-0.1.js"></script><script async custom-element="amp-iframe" src="https://cdn.ampproject.org/v0/amp-iframe-0.1.js"></script>
 <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
   <title>Dra. Lorena Mariano · Médica Dentista no Porto</title>
   <meta name="description" content="Dra. Lorena Mariano — Médica Dentista da família no Porto, Rua de Santa Catarina, 375. Atendimento dos 6 meses aos 100 anos. Especialista em Endodontia, Mestre em Estomatologia e Patologia Oral e Doutorada em Medicina Regenerativa pela Universidade do Porto.">
@@ -496,6 +496,7 @@
 .reveal,.reveal.is-in,.reveal.is-visible{opacity:1;transform:none}
 .delayed-cta{opacity:1;visibility:visible;transform:none}
 :where(.portrait-frame,.map){position:relative}
+.cc-banner{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:440px;display:flex;flex-direction:column;gap:14px;padding:18px 20px;border-radius:18px;background:#fffdf9;color:#2b1a1d;box-shadow:0 18px 50px -12px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.06);font-size:.92rem;line-height:1.5}.cc-banner p{margin:0}.cc-actions{display:flex;gap:8px}.cc-btn{flex:1;padding:10px 16px;border-radius:999px;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer;border:1px solid currentColor;background:transparent;color:inherit}.cc-accept{background:#66202d;border-color:#66202d;color:#fffdf9}@media (min-width:640px){.cc-banner{right:auto}}.cc-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body><div id="ampwrap">
@@ -758,13 +759,13 @@
   </main>
   <footer class="footer">
     <div class="container">
-      <span>© <span id="year">2026</span> Dra. Lorena Mariano · Médica Dentista · Porto</span>
+      <span>© <span id="year">2026</span> Dra. Lorena Mariano · Médica Dentista · Porto · <button type="button" class="cc-link" on="tap:consent.prompt">Preferências de cookies</button></span>
       <span>Rua de Santa Catarina, 375, Porto · <a href="tel:+351221130281">+351 221 130 281</a> · <a href="tel:+351911838363">+351 911 838 363</a></span>
     </div>
   </footer>
   <a class="wa-float wa-link" href="https://wa.me/351911838363" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
     <svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 6.67 2.77 9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.45 9.43zm8.03-17.46A11.27 11.27 0 0 0 12.05.7C5.8.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.6l6.02-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"></path></svg>
   </a>
-</div><amp-analytics type="gtag" data-credentials="include"><script type="application/json">{"vars": {"gtag_id": "G-8L2MJ3494Z", "config": {"G-8L2MJ3494Z": {"groups": "default"}}}}</script></amp-analytics></body>
+</div><amp-consent id="consent" layout="nodisplay"><script type="application/json">{"consentInstanceId":"cookie-consent","consentRequired":true,"promptUI":"cc-ui"}</script><div id="cc-ui" class="cc-banner" role="region" aria-label="Aviso de cookies"><p>Utilizamos cookies do Google Analytics para perceber como o site é utilizado e melhorá-lo. Só são ativados se aceitar.</p><div class="cc-actions"><button type="button" class="cc-btn" on="tap:consent.reject">Recusar</button><button type="button" class="cc-btn cc-accept" on="tap:consent.accept">Aceitar</button></div></div></amp-consent><amp-analytics type="gtag" data-credentials="include" data-block-on-consent><script type="application/json">{"vars": {"gtag_id": "G-8L2MJ3494Z", "config": {"G-8L2MJ3494Z": {"groups": "default"}}}}</script></amp-analytics></body>
 
 </html>
