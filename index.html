@@ -30,6 +30,9 @@
   <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <!-- Fontes hospedadas no próprio site (sem chamar o Google antes do consentimento) -->
+  <!-- Fontes do primeiro bloco: baixam junto com o HTML (evita troca de fonte tardia e deslocamento do layout) -->
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-normal-300-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
 
   <script type="application/ld+json">
@@ -441,7 +444,7 @@
     /* Footer */
     .footer { background: var(--wine-950); color: rgba(248,242,234,.6); font-size: 14px; border-top: 1px solid rgba(201,162,107,.18); }
     .footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 28px; padding-bottom: 28px; }
-    .footer a { color: var(--gold-light); text-decoration: none; }
+    .footer a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; }
 
     /* Floating WhatsApp */
     .wa-float {
@@ -595,7 +598,7 @@
 
         <div class="portrait">
           <div class="portrait-frame">
-            <img src="assets/lorena-mariano.jpg" alt="Retrato da Dra. Lorena Mariano, médica dentista, sorrindo" width="900" height="1128" fetchpriority="high">
+            <img src="assets/lorena-mariano-720.webp" srcset="assets/lorena-mariano-480.webp 480w, assets/lorena-mariano-720.webp 720w, assets/lorena-mariano-900.webp 900w" sizes="(max-width: 900px) 92vw, 506px" alt="Retrato da Dra. Lorena Mariano, médica dentista, sorrindo" width="900" height="1128" fetchpriority="high">
           </div>
           <div class="portrait-badge">
             <strong>10+</strong>

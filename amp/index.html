@@ -530,7 +530,7 @@
     .cta .eyebrow { color: var(--gold-light); }
     .footer { background: var(--wine-950); color: rgba(248,242,234,.6); font-size: 14px; border-top: 1px solid rgba(201,162,107,.18); }
     .footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-top: 28px; padding-bottom: 28px; }
-    .footer a { color: var(--gold-light); text-decoration: none; }
+    .footer a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 3px; }
     .wa-float {
       position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 60;
       width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center;
@@ -669,7 +669,7 @@
         </div>
         <div class="portrait">
           <div class="portrait-frame">
-            <amp-img src="/assets/lorena-mariano.jpg" layout="fill" alt="Retrato da Dra. Lorena Mariano, médica dentista, sorrindo"></amp-img>
+            <amp-img src="/assets/lorena-mariano-720.webp" srcset="/assets/lorena-mariano-480.webp 480w, /assets/lorena-mariano-720.webp 720w, /assets/lorena-mariano-900.webp 900w" sizes="(max-width: 900px) 92vw, 506px" layout="fill" alt="Retrato da Dra. Lorena Mariano, médica dentista, sorrindo"></amp-img>
           </div>
           <div class="portrait-badge">
             <strong>10+</strong>
